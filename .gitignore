@@ -1,0 +1,4 @@
+node_modules
+output
+.remotion
+tsconfig.check.*.json
