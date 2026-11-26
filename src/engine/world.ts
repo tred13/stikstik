@@ -12,7 +12,9 @@ import { TONE, CHAR, LFB, twoTone, untone } from "./shade";
 import { NOINK } from "./ink";
 import { Pool, Actor, Fx, SU_SWING } from "./cast";
 import { stage, snapFx, splashFx, creakFx, SIGN_AT } from "@story";
-import { FPS, D0, SHOTS, PARK, ANCHOR, SNAP, camAt, bridgeState, deckY, dropW, shapeZ, snapEnd, front, BridgeState, V3, smooth, FOREGROUND, ShotDef } from "@story";
+import { FPS, D0, PARK, ANCHOR, deckY, dropW, shapeZ, snapEnd, BridgeState, V3, smooth } from "./layout";
+import type { ShotBase as ShotDef } from "./storykit";
+import { SHOTS, SNAP, camAt, bridgeState, front, FOREGROUND, signVisible } from "@story";
 
 // ---------------- assets ----------------
 const KENNEY = ["tree_oak", "tree_default", "tree_detailed", "tree_fat", "tree_cone", "tree-high-round", "tree", "plant_bushLarge", "plant_bushDetailed",
@@ -400,7 +402,7 @@ export class World {
     for (const g of this.fgs) g.o.visible = f >= g.a && f < g.b && g.a < s.b && g.b > s.a;
     // ---- bridge ----
     this.poseBridge(b, t, tau, id);
-    this.sign.visible = id >= 14;
+    this.sign.visible = signVisible(id);
     for (const sm of this.smoke) {
       const u = (t * 0.11 + sm.k) % 1, sz = 3 + u * 9;
       sm.m.position.set(sm.top[0] - u * 18, sm.top[1] + u * 13 + u * u * 4, sm.top[2] + u * 3);

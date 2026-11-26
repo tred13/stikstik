@@ -8,7 +8,7 @@ import {
   Pen, bodyFront, bodySide, swingKid, soldier, townsfolk, OFFICER, KID, PARENT, fxNote, fxBurst, fxSplash, fxStars, fxCreak, fxRing, fxBlob, fxShadow, fxContact, fxPlank, fxDrum,
   Outfit, Expr, FrontOpts, SideOpts,
 } from "./toon";
-import { FPS } from "@story";
+import { FPS } from "./layout";
 import { LIGHTS } from "./lights";
 const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 import { NOINK } from "./ink";
