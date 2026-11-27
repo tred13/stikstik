@@ -28,10 +28,10 @@ export const front = (tau: number) => -20 - 1.6 * Math.min(tau, BREAK);
 const Fz = (id: number, f: number) => front(SHOTS[id - 1].tau(f / 30));
 
 const CAMS: Record<number, Key[]> = {
-  1: [{ f: 0, s: (f) => dolly([6, D0 + 2.4, -46], [0, D0 + 1.5, -26], pushK(f, 0, 0.0025), { fov: 44 }) }],
+  1: [{ f: 0, s: (f) => dolly([0.6, D0 + 2.8, -49], [1.5, D0 + 1.4, -26], pushK(f, 0, 0.0025), { fov: 46 }) }],
   2: [{ f: 120, s: (f) => { const F = Fz(2, f); return dolly([0.6, D0 + 1.7, F - 7], [0, D0 + 1.5, F + 1], pushK(f, 120, 0.0025), { fov: 38 }); } }],
   3: [{ f: 210, s: (f) => zoom([1.3, D0 + 1.6, -36.6], [2.9, D0 + 1.3, -31.2], 42, pushK(f, 210, 0.0025)) }],
-  4: [{ f: 300, s: (f) => dolly([5.5, D0 + 3.2, -50], [0, D0 + 1.2, -33], pushK(f, 300, 0.0015), { fov: 44 }) }],
+  4: [{ f: 300, s: (f) => dolly([5.0, D0 + 2.0, -47], [0.3, D0 + 1.2, -35], pushK(f, 300, 0.0015), { fov: 42 }) }],
 };
 export const { camAt, keyEnd } = makeCamera(CAMS, []);
 
