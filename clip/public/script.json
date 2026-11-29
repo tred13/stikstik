@@ -1,0 +1,16 @@
+{
+  "voice": "en-US-GuyNeural",
+  "rate": "+6%",
+  "lines": [
+    { "id": "hook",   "text": "In 1983, a Boeing 767 lost both engines at forty-one thousand feet." },
+    { "id": "metric", "text": "Canada was switching to metric, and this jet was Air Canada's first to measure fuel in kilograms." },
+    { "id": "math",   "text": "Its fuel gauges were blank, so the fuel was measured by hand. And the math used pounds, not kilograms." },
+    { "id": "half",   "text": "The jet took off with less than half the fuel it needed." },
+    { "id": "alarm",  "text": "Over Ontario, the alarms started. Then the engines went silent." },
+    { "id": "pilots", "text": "Captain Bob Pearson was an experienced glider pilot. His co-pilot, Maurice Quintal, knew an old air force base nearby." },
+    { "id": "gimli",  "text": "But that runway had become a racetrack, and it was Family Day." },
+    { "id": "land",   "text": "Pearson glided in. The nose wheel collapsed, sparks flew, and the jet slid to a stop." },
+    { "id": "safe",   "text": "All sixty-nine people survived. Racers even put out a small fire with hand extinguishers." },
+    { "id": "coda",   "text": "The jet flew for twenty-five more years. Always check your units." }
+  ]
+}

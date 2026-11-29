@@ -1,0 +1,7 @@
+node_modules
+output
+.remotion
+__pycache__
+public/audio/voice.wav
+public/audio/mix.wav
+public/audio/_lines

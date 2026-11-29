@@ -1,0 +1,1206 @@
+{
+ "voice": "estimate",
+ "model": "estimate",
+ "durationSec": 44.458,
+ "totalFrames": 1361,
+ "lines": {
+  "hook": {
+   "s": 0.1,
+   "e": 3.623,
+   "f0": 0,
+   "f1": 115
+  },
+  "metric": {
+   "s": 3.843,
+   "e": 8.718,
+   "f0": 115,
+   "f1": 268
+  },
+  "math": {
+   "s": 8.938,
+   "e": 14.633,
+   "f0": 268,
+   "f1": 446
+  },
+  "half": {
+   "s": 14.853,
+   "e": 18.296,
+   "f0": 446,
+   "f1": 555
+  },
+  "alarm": {
+   "s": 18.516,
+   "e": 21.699,
+   "f0": 555,
+   "f1": 658
+  },
+  "pilots": {
+   "s": 21.919,
+   "e": 27.614,
+   "f0": 658,
+   "f1": 835
+  },
+  "gimli": {
+   "s": 27.834,
+   "e": 31.357,
+   "f0": 835,
+   "f1": 947
+  },
+  "land": {
+   "s": 31.577,
+   "e": 36.462,
+   "f0": 947,
+   "f1": 1100
+  },
+  "safe": {
+   "s": 36.682,
+   "e": 40.865,
+   "f0": 1100,
+   "f1": 1233
+  },
+  "coda": {
+   "s": 41.085,
+   "e": 44.458,
+   "f0": 1233,
+   "f1": 1361
+  }
+ },
+ "words": [
+  {
+   "w": "In",
+   "s": 0.1,
+   "e": 0.258,
+   "startMs": 100,
+   "endMs": 258,
+   "line": "hook"
+  },
+  {
+   "w": "1983,",
+   "s": 0.258,
+   "e": 0.505,
+   "startMs": 258,
+   "endMs": 505,
+   "line": "hook"
+  },
+  {
+   "w": "a",
+   "s": 0.585,
+   "e": 0.743,
+   "startMs": 585,
+   "endMs": 743,
+   "line": "hook"
+  },
+  {
+   "w": "Boeing",
+   "s": 0.743,
+   "e": 1.081,
+   "startMs": 743,
+   "endMs": 1081,
+   "line": "hook"
+  },
+  {
+   "w": "767",
+   "s": 1.081,
+   "e": 1.284,
+   "startMs": 1081,
+   "endMs": 1284,
+   "line": "hook"
+  },
+  {
+   "w": "lost",
+   "s": 1.284,
+   "e": 1.531,
+   "startMs": 1284,
+   "endMs": 1531,
+   "line": "hook"
+  },
+  {
+   "w": "both",
+   "s": 1.531,
+   "e": 1.779,
+   "startMs": 1531,
+   "endMs": 1779,
+   "line": "hook"
+  },
+  {
+   "w": "engines",
+   "s": 1.779,
+   "e": 2.162,
+   "startMs": 1779,
+   "endMs": 2162,
+   "line": "hook"
+  },
+  {
+   "w": "at",
+   "s": 2.162,
+   "e": 2.32,
+   "startMs": 2162,
+   "endMs": 2320,
+   "line": "hook"
+  },
+  {
+   "w": "forty-one",
+   "s": 2.32,
+   "e": 2.748,
+   "startMs": 2320,
+   "endMs": 2748,
+   "line": "hook"
+  },
+  {
+   "w": "thousand",
+   "s": 2.748,
+   "e": 3.175,
+   "startMs": 2748,
+   "endMs": 3175,
+   "line": "hook"
+  },
+  {
+   "w": "feet.",
+   "s": 3.175,
+   "e": 3.423,
+   "startMs": 3175,
+   "endMs": 3423,
+   "line": "hook"
+  },
+  {
+   "w": "Canada",
+   "s": 3.843,
+   "e": 4.176,
+   "startMs": 3843,
+   "endMs": 4176,
+   "line": "metric"
+  },
+  {
+   "w": "was",
+   "s": 4.176,
+   "e": 4.376,
+   "startMs": 4176,
+   "endMs": 4376,
+   "line": "metric"
+  },
+  {
+   "w": "switching",
+   "s": 4.376,
+   "e": 4.842,
+   "startMs": 4376,
+   "endMs": 4842,
+   "line": "metric"
+  },
+  {
+   "w": "to",
+   "s": 4.842,
+   "e": 4.997,
+   "startMs": 4842,
+   "endMs": 4997,
+   "line": "metric"
+  },
+  {
+   "w": "metric,",
+   "s": 4.997,
+   "e": 5.33,
+   "startMs": 4997,
+   "endMs": 5330,
+   "line": "metric"
+  },
+  {
+   "w": "and",
+   "s": 5.41,
+   "e": 5.61,
+   "startMs": 5410,
+   "endMs": 5610,
+   "line": "metric"
+  },
+  {
+   "w": "this",
+   "s": 5.61,
+   "e": 5.854,
+   "startMs": 5610,
+   "endMs": 5854,
+   "line": "metric"
+  },
+  {
+   "w": "jet",
+   "s": 5.854,
+   "e": 6.054,
+   "startMs": 5854,
+   "endMs": 6054,
+   "line": "metric"
+  },
+  {
+   "w": "was",
+   "s": 6.054,
+   "e": 6.254,
+   "startMs": 6054,
+   "endMs": 6254,
+   "line": "metric"
+  },
+  {
+   "w": "Air",
+   "s": 6.254,
+   "e": 6.454,
+   "startMs": 6254,
+   "endMs": 6454,
+   "line": "metric"
+  },
+  {
+   "w": "Canada's",
+   "s": 6.454,
+   "e": 6.831,
+   "startMs": 6454,
+   "endMs": 6831,
+   "line": "metric"
+  },
+  {
+   "w": "first",
+   "s": 6.831,
+   "e": 7.119,
+   "startMs": 6831,
+   "endMs": 7119,
+   "line": "metric"
+  },
+  {
+   "w": "to",
+   "s": 7.119,
+   "e": 7.275,
+   "startMs": 7119,
+   "endMs": 7275,
+   "line": "metric"
+  },
+  {
+   "w": "measure",
+   "s": 7.275,
+   "e": 7.652,
+   "startMs": 7275,
+   "endMs": 7652,
+   "line": "metric"
+  },
+  {
+   "w": "fuel",
+   "s": 7.652,
+   "e": 7.896,
+   "startMs": 7652,
+   "endMs": 7896,
+   "line": "metric"
+  },
+  {
+   "w": "in",
+   "s": 7.896,
+   "e": 8.052,
+   "startMs": 7896,
+   "endMs": 8052,
+   "line": "metric"
+  },
+  {
+   "w": "kilograms.",
+   "s": 8.052,
+   "e": 8.518,
+   "startMs": 8052,
+   "endMs": 8518,
+   "line": "metric"
+  },
+  {
+   "w": "Its",
+   "s": 8.938,
+   "e": 9.151,
+   "startMs": 8938,
+   "endMs": 9151,
+   "line": "math"
+  },
+  {
+   "w": "fuel",
+   "s": 9.151,
+   "e": 9.411,
+   "startMs": 9151,
+   "endMs": 9411,
+   "line": "math"
+  },
+  {
+   "w": "gauges",
+   "s": 9.411,
+   "e": 9.766,
+   "startMs": 9411,
+   "endMs": 9766,
+   "line": "math"
+  },
+  {
+   "w": "were",
+   "s": 9.766,
+   "e": 10.026,
+   "startMs": 9766,
+   "endMs": 10026,
+   "line": "math"
+  },
+  {
+   "w": "blank,",
+   "s": 10.026,
+   "e": 10.334,
+   "startMs": 10026,
+   "endMs": 10334,
+   "line": "math"
+  },
+  {
+   "w": "so",
+   "s": 10.414,
+   "e": 10.58,
+   "startMs": 10414,
+   "endMs": 10580,
+   "line": "math"
+  },
+  {
+   "w": "the",
+   "s": 10.58,
+   "e": 10.793,
+   "startMs": 10580,
+   "endMs": 10793,
+   "line": "math"
+  },
+  {
+   "w": "fuel",
+   "s": 10.793,
+   "e": 11.053,
+   "startMs": 10793,
+   "endMs": 11053,
+   "line": "math"
+  },
+  {
+   "w": "was",
+   "s": 11.053,
+   "e": 11.266,
+   "startMs": 11053,
+   "endMs": 11266,
+   "line": "math"
+  },
+  {
+   "w": "measured",
+   "s": 11.266,
+   "e": 11.716,
+   "startMs": 11266,
+   "endMs": 11716,
+   "line": "math"
+  },
+  {
+   "w": "by",
+   "s": 11.716,
+   "e": 11.881,
+   "startMs": 11716,
+   "endMs": 11881,
+   "line": "math"
+  },
+  {
+   "w": "hand.",
+   "s": 11.881,
+   "e": 12.142,
+   "startMs": 11881,
+   "endMs": 12142,
+   "line": "math"
+  },
+  {
+   "w": "And",
+   "s": 12.342,
+   "e": 12.554,
+   "startMs": 12342,
+   "endMs": 12554,
+   "line": "math"
+  },
+  {
+   "w": "the",
+   "s": 12.554,
+   "e": 12.767,
+   "startMs": 12554,
+   "endMs": 12767,
+   "line": "math"
+  },
+  {
+   "w": "math",
+   "s": 12.767,
+   "e": 13.028,
+   "startMs": 12767,
+   "endMs": 13028,
+   "line": "math"
+  },
+  {
+   "w": "used",
+   "s": 13.028,
+   "e": 13.288,
+   "startMs": 13028,
+   "endMs": 13288,
+   "line": "math"
+  },
+  {
+   "w": "pounds,",
+   "s": 13.288,
+   "e": 13.643,
+   "startMs": 13288,
+   "endMs": 13643,
+   "line": "math"
+  },
+  {
+   "w": "not",
+   "s": 13.723,
+   "e": 13.936,
+   "startMs": 13723,
+   "endMs": 13936,
+   "line": "math"
+  },
+  {
+   "w": "kilograms.",
+   "s": 13.936,
+   "e": 14.433,
+   "startMs": 13936,
+   "endMs": 14433,
+   "line": "math"
+  },
+  {
+   "w": "The",
+   "s": 14.853,
+   "e": 15.088,
+   "startMs": 14853,
+   "endMs": 15088,
+   "line": "half"
+  },
+  {
+   "w": "jet",
+   "s": 15.088,
+   "e": 15.324,
+   "startMs": 15088,
+   "endMs": 15324,
+   "line": "half"
+  },
+  {
+   "w": "took",
+   "s": 15.324,
+   "e": 15.611,
+   "startMs": 15324,
+   "endMs": 15611,
+   "line": "half"
+  },
+  {
+   "w": "off",
+   "s": 15.611,
+   "e": 15.847,
+   "startMs": 15611,
+   "endMs": 15847,
+   "line": "half"
+  },
+  {
+   "w": "with",
+   "s": 15.847,
+   "e": 16.135,
+   "startMs": 15847,
+   "endMs": 16135,
+   "line": "half"
+  },
+  {
+   "w": "less",
+   "s": 16.135,
+   "e": 16.422,
+   "startMs": 16135,
+   "endMs": 16422,
+   "line": "half"
+  },
+  {
+   "w": "than",
+   "s": 16.422,
+   "e": 16.71,
+   "startMs": 16422,
+   "endMs": 16710,
+   "line": "half"
+  },
+  {
+   "w": "half",
+   "s": 16.71,
+   "e": 16.998,
+   "startMs": 16710,
+   "endMs": 16998,
+   "line": "half"
+  },
+  {
+   "w": "the",
+   "s": 16.998,
+   "e": 17.233,
+   "startMs": 16998,
+   "endMs": 17233,
+   "line": "half"
+  },
+  {
+   "w": "fuel",
+   "s": 17.233,
+   "e": 17.521,
+   "startMs": 17233,
+   "endMs": 17521,
+   "line": "half"
+  },
+  {
+   "w": "it",
+   "s": 17.521,
+   "e": 17.704,
+   "startMs": 17521,
+   "endMs": 17704,
+   "line": "half"
+  },
+  {
+   "w": "needed.",
+   "s": 17.704,
+   "e": 18.096,
+   "startMs": 17704,
+   "endMs": 18096,
+   "line": "half"
+  },
+  {
+   "w": "Over",
+   "s": 18.516,
+   "e": 18.741,
+   "startMs": 18516,
+   "endMs": 18741,
+   "line": "alarm"
+  },
+  {
+   "w": "Ontario,",
+   "s": 18.741,
+   "e": 19.09,
+   "startMs": 18741,
+   "endMs": 19090,
+   "line": "alarm"
+  },
+  {
+   "w": "the",
+   "s": 19.17,
+   "e": 19.354,
+   "startMs": 19170,
+   "endMs": 19354,
+   "line": "alarm"
+  },
+  {
+   "w": "alarms",
+   "s": 19.354,
+   "e": 19.661,
+   "startMs": 19354,
+   "endMs": 19661,
+   "line": "alarm"
+  },
+  {
+   "w": "started.",
+   "s": 19.661,
+   "e": 20.009,
+   "startMs": 19661,
+   "endMs": 20009,
+   "line": "alarm"
+  },
+  {
+   "w": "Then",
+   "s": 20.209,
+   "e": 20.434,
+   "startMs": 20209,
+   "endMs": 20434,
+   "line": "alarm"
+  },
+  {
+   "w": "the",
+   "s": 20.434,
+   "e": 20.618,
+   "startMs": 20434,
+   "endMs": 20618,
+   "line": "alarm"
+  },
+  {
+   "w": "engines",
+   "s": 20.618,
+   "e": 20.967,
+   "startMs": 20618,
+   "endMs": 20967,
+   "line": "alarm"
+  },
+  {
+   "w": "went",
+   "s": 20.967,
+   "e": 21.192,
+   "startMs": 20967,
+   "endMs": 21192,
+   "line": "alarm"
+  },
+  {
+   "w": "silent.",
+   "s": 21.192,
+   "e": 21.499,
+   "startMs": 21192,
+   "endMs": 21499,
+   "line": "alarm"
+  },
+  {
+   "w": "Captain",
+   "s": 21.919,
+   "e": 22.272,
+   "startMs": 21919,
+   "endMs": 22272,
+   "line": "pilots"
+  },
+  {
+   "w": "Bob",
+   "s": 22.272,
+   "e": 22.459,
+   "startMs": 22272,
+   "endMs": 22459,
+   "line": "pilots"
+  },
+  {
+   "w": "Pearson",
+   "s": 22.459,
+   "e": 22.813,
+   "startMs": 22459,
+   "endMs": 22813,
+   "line": "pilots"
+  },
+  {
+   "w": "was",
+   "s": 22.813,
+   "e": 23.0,
+   "startMs": 22813,
+   "endMs": 23000,
+   "line": "pilots"
+  },
+  {
+   "w": "an",
+   "s": 23.0,
+   "e": 23.146,
+   "startMs": 23000,
+   "endMs": 23146,
+   "line": "pilots"
+  },
+  {
+   "w": "experienced",
+   "s": 23.146,
+   "e": 23.665,
+   "startMs": 23146,
+   "endMs": 23665,
+   "line": "pilots"
+  },
+  {
+   "w": "glider",
+   "s": 23.665,
+   "e": 23.977,
+   "startMs": 23665,
+   "endMs": 23977,
+   "line": "pilots"
+  },
+  {
+   "w": "pilot.",
+   "s": 23.977,
+   "e": 24.247,
+   "startMs": 23977,
+   "endMs": 24247,
+   "line": "pilots"
+  },
+  {
+   "w": "His",
+   "s": 24.447,
+   "e": 24.635,
+   "startMs": 24447,
+   "endMs": 24635,
+   "line": "pilots"
+  },
+  {
+   "w": "co-pilot,",
+   "s": 24.635,
+   "e": 24.988,
+   "startMs": 24635,
+   "endMs": 24988,
+   "line": "pilots"
+  },
+  {
+   "w": "Maurice",
+   "s": 25.068,
+   "e": 25.421,
+   "startMs": 25068,
+   "endMs": 25421,
+   "line": "pilots"
+  },
+  {
+   "w": "Quintal,",
+   "s": 25.421,
+   "e": 25.775,
+   "startMs": 25421,
+   "endMs": 25775,
+   "line": "pilots"
+  },
+  {
+   "w": "knew",
+   "s": 25.855,
+   "e": 26.083,
+   "startMs": 25855,
+   "endMs": 26083,
+   "line": "pilots"
+  },
+  {
+   "w": "an",
+   "s": 26.083,
+   "e": 26.229,
+   "startMs": 26083,
+   "endMs": 26229,
+   "line": "pilots"
+  },
+  {
+   "w": "old",
+   "s": 26.229,
+   "e": 26.416,
+   "startMs": 26229,
+   "endMs": 26416,
+   "line": "pilots"
+  },
+  {
+   "w": "air",
+   "s": 26.416,
+   "e": 26.603,
+   "startMs": 26416,
+   "endMs": 26603,
+   "line": "pilots"
+  },
+  {
+   "w": "force",
+   "s": 26.603,
+   "e": 26.874,
+   "startMs": 26603,
+   "endMs": 26874,
+   "line": "pilots"
+  },
+  {
+   "w": "base",
+   "s": 26.874,
+   "e": 27.102,
+   "startMs": 26874,
+   "endMs": 27102,
+   "line": "pilots"
+  },
+  {
+   "w": "nearby.",
+   "s": 27.102,
+   "e": 27.414,
+   "startMs": 27102,
+   "endMs": 27414,
+   "line": "pilots"
+  },
+  {
+   "w": "But",
+   "s": 27.834,
+   "e": 28.049,
+   "startMs": 27834,
+   "endMs": 28049,
+   "line": "gimli"
+  },
+  {
+   "w": "that",
+   "s": 28.049,
+   "e": 28.311,
+   "startMs": 28049,
+   "endMs": 28311,
+   "line": "gimli"
+  },
+  {
+   "w": "runway",
+   "s": 28.311,
+   "e": 28.669,
+   "startMs": 28311,
+   "endMs": 28669,
+   "line": "gimli"
+  },
+  {
+   "w": "had",
+   "s": 28.669,
+   "e": 28.883,
+   "startMs": 28669,
+   "endMs": 28883,
+   "line": "gimli"
+  },
+  {
+   "w": "become",
+   "s": 28.883,
+   "e": 29.241,
+   "startMs": 28883,
+   "endMs": 29241,
+   "line": "gimli"
+  },
+  {
+   "w": "a",
+   "s": 29.241,
+   "e": 29.408,
+   "startMs": 29241,
+   "endMs": 29408,
+   "line": "gimli"
+  },
+  {
+   "w": "racetrack,",
+   "s": 29.408,
+   "e": 29.909,
+   "startMs": 29408,
+   "endMs": 29909,
+   "line": "gimli"
+  },
+  {
+   "w": "and",
+   "s": 29.989,
+   "e": 30.203,
+   "startMs": 29989,
+   "endMs": 30203,
+   "line": "gimli"
+  },
+  {
+   "w": "it",
+   "s": 30.203,
+   "e": 30.37,
+   "startMs": 30203,
+   "endMs": 30370,
+   "line": "gimli"
+  },
+  {
+   "w": "was",
+   "s": 30.37,
+   "e": 30.585,
+   "startMs": 30370,
+   "endMs": 30585,
+   "line": "gimli"
+  },
+  {
+   "w": "Family",
+   "s": 30.585,
+   "e": 30.943,
+   "startMs": 30585,
+   "endMs": 30943,
+   "line": "gimli"
+  },
+  {
+   "w": "Day.",
+   "s": 30.943,
+   "e": 31.157,
+   "startMs": 30943,
+   "endMs": 31157,
+   "line": "gimli"
+  },
+  {
+   "w": "Pearson",
+   "s": 31.577,
+   "e": 31.981,
+   "startMs": 31577,
+   "endMs": 31981,
+   "line": "land"
+  },
+  {
+   "w": "glided",
+   "s": 31.981,
+   "e": 32.338,
+   "startMs": 31981,
+   "endMs": 32338,
+   "line": "land"
+  },
+  {
+   "w": "in.",
+   "s": 32.338,
+   "e": 32.504,
+   "startMs": 32338,
+   "endMs": 32504,
+   "line": "land"
+  },
+  {
+   "w": "The",
+   "s": 32.704,
+   "e": 32.918,
+   "startMs": 32704,
+   "endMs": 32918,
+   "line": "land"
+  },
+  {
+   "w": "nose",
+   "s": 32.918,
+   "e": 33.179,
+   "startMs": 32918,
+   "endMs": 33179,
+   "line": "land"
+  },
+  {
+   "w": "wheel",
+   "s": 33.179,
+   "e": 33.488,
+   "startMs": 33179,
+   "endMs": 33488,
+   "line": "land"
+  },
+  {
+   "w": "collapsed,",
+   "s": 33.488,
+   "e": 33.987,
+   "startMs": 33488,
+   "endMs": 33987,
+   "line": "land"
+  },
+  {
+   "w": "sparks",
+   "s": 34.067,
+   "e": 34.423,
+   "startMs": 34067,
+   "endMs": 34423,
+   "line": "land"
+  },
+  {
+   "w": "flew,",
+   "s": 34.423,
+   "e": 34.685,
+   "startMs": 34423,
+   "endMs": 34685,
+   "line": "land"
+  },
+  {
+   "w": "and",
+   "s": 34.765,
+   "e": 34.979,
+   "startMs": 34765,
+   "endMs": 34979,
+   "line": "land"
+  },
+  {
+   "w": "the",
+   "s": 34.979,
+   "e": 35.192,
+   "startMs": 34979,
+   "endMs": 35192,
+   "line": "land"
+  },
+  {
+   "w": "jet",
+   "s": 35.192,
+   "e": 35.406,
+   "startMs": 35192,
+   "endMs": 35406,
+   "line": "land"
+  },
+  {
+   "w": "slid",
+   "s": 35.406,
+   "e": 35.668,
+   "startMs": 35406,
+   "endMs": 35668,
+   "line": "land"
+  },
+  {
+   "w": "to",
+   "s": 35.668,
+   "e": 35.834,
+   "startMs": 35668,
+   "endMs": 35834,
+   "line": "land"
+  },
+  {
+   "w": "a",
+   "s": 35.834,
+   "e": 36.0,
+   "startMs": 35834,
+   "endMs": 36000,
+   "line": "land"
+  },
+  {
+   "w": "stop.",
+   "s": 36.0,
+   "e": 36.262,
+   "startMs": 36000,
+   "endMs": 36262,
+   "line": "land"
+  },
+  {
+   "w": "All",
+   "s": 36.682,
+   "e": 36.861,
+   "startMs": 36682,
+   "endMs": 36861,
+   "line": "safe"
+  },
+  {
+   "w": "sixty-nine",
+   "s": 36.861,
+   "e": 37.279,
+   "startMs": 36861,
+   "endMs": 37279,
+   "line": "safe"
+  },
+  {
+   "w": "people",
+   "s": 37.279,
+   "e": 37.578,
+   "startMs": 37279,
+   "endMs": 37578,
+   "line": "safe"
+  },
+  {
+   "w": "survived.",
+   "s": 37.578,
+   "e": 37.956,
+   "startMs": 37578,
+   "endMs": 37956,
+   "line": "safe"
+  },
+  {
+   "w": "Racers",
+   "s": 38.156,
+   "e": 38.455,
+   "startMs": 38156,
+   "endMs": 38455,
+   "line": "safe"
+  },
+  {
+   "w": "even",
+   "s": 38.455,
+   "e": 38.674,
+   "startMs": 38455,
+   "endMs": 38674,
+   "line": "safe"
+  },
+  {
+   "w": "put",
+   "s": 38.674,
+   "e": 38.853,
+   "startMs": 38674,
+   "endMs": 38853,
+   "line": "safe"
+  },
+  {
+   "w": "out",
+   "s": 38.853,
+   "e": 39.032,
+   "startMs": 38853,
+   "endMs": 39032,
+   "line": "safe"
+  },
+  {
+   "w": "a",
+   "s": 39.032,
+   "e": 39.172,
+   "startMs": 39032,
+   "endMs": 39172,
+   "line": "safe"
+  },
+  {
+   "w": "small",
+   "s": 39.172,
+   "e": 39.431,
+   "startMs": 39172,
+   "endMs": 39431,
+   "line": "safe"
+  },
+  {
+   "w": "fire",
+   "s": 39.431,
+   "e": 39.65,
+   "startMs": 39431,
+   "endMs": 39650,
+   "line": "safe"
+  },
+  {
+   "w": "with",
+   "s": 39.65,
+   "e": 39.869,
+   "startMs": 39650,
+   "endMs": 39869,
+   "line": "safe"
+  },
+  {
+   "w": "hand",
+   "s": 39.869,
+   "e": 40.088,
+   "startMs": 39869,
+   "endMs": 40088,
+   "line": "safe"
+  },
+  {
+   "w": "extinguishers.",
+   "s": 40.088,
+   "e": 40.665,
+   "startMs": 40088,
+   "endMs": 40665,
+   "line": "safe"
+  },
+  {
+   "w": "The",
+   "s": 41.085,
+   "e": 41.281,
+   "startMs": 41085,
+   "endMs": 41281,
+   "line": "coda"
+  },
+  {
+   "w": "jet",
+   "s": 41.281,
+   "e": 41.476,
+   "startMs": 41281,
+   "endMs": 41476,
+   "line": "coda"
+  },
+  {
+   "w": "flew",
+   "s": 41.476,
+   "e": 41.715,
+   "startMs": 41476,
+   "endMs": 41715,
+   "line": "coda"
+  },
+  {
+   "w": "for",
+   "s": 41.715,
+   "e": 41.91,
+   "startMs": 41715,
+   "endMs": 41910,
+   "line": "coda"
+  },
+  {
+   "w": "twenty-five",
+   "s": 41.91,
+   "e": 42.409,
+   "startMs": 41910,
+   "endMs": 42409,
+   "line": "coda"
+  },
+  {
+   "w": "more",
+   "s": 42.409,
+   "e": 42.648,
+   "startMs": 42409,
+   "endMs": 42648,
+   "line": "coda"
+  },
+  {
+   "w": "years.",
+   "s": 42.648,
+   "e": 42.93,
+   "startMs": 42648,
+   "endMs": 42930,
+   "line": "coda"
+  },
+  {
+   "w": "Always",
+   "s": 43.13,
+   "e": 43.455,
+   "startMs": 43130,
+   "endMs": 43455,
+   "line": "coda"
+  },
+  {
+   "w": "check",
+   "s": 43.455,
+   "e": 43.738,
+   "startMs": 43455,
+   "endMs": 43738,
+   "line": "coda"
+  },
+  {
+   "w": "your",
+   "s": 43.738,
+   "e": 43.976,
+   "startMs": 43738,
+   "endMs": 43976,
+   "line": "coda"
+  },
+  {
+   "w": "units.",
+   "s": 43.976,
+   "e": 44.258,
+   "startMs": 43976,
+   "endMs": 44258,
+   "line": "coda"
+  }
+ ]
+}
